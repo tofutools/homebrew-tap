@@ -1,8 +1,8 @@
 class Tclaude < Formula
   desc "Tmux-based multi-agent session manager for Claude Code and Codex CLI"
   homepage "https://github.com/tofutools/tclaude"
-  url "https://github.com/tofutools/tclaude/archive/refs/tags/v0.0.3371.tar.gz"
-  sha256 "971aca6b96ccf516083b53dcc83afd8c758eb5887772634af70cb89892fb4768"
+  url "https://github.com/tofutools/tclaude/archive/refs/tags/v0.0.3372.tar.gz"
+  sha256 "75838f1982571113c7a2c819e894872b4a614621f7f87703bd9c3c8a9fa30abe"
   license "MIT"
   head "https://github.com/tofutools/tclaude.git", branch: "main"
 
